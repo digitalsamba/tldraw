@@ -118,6 +118,14 @@ export function useDocumentEvents() {
 					break
 				}
 				case 'Escape': {
+					// Radix closes its menus and dialogs in the capture phase, so a layer that
+					// handled this press is already gone from openMenus by now. Focus the container
+					// so that it gets the keyup, or the shortcuts would treat Escape as still held.
+					if (e.defaultPrevented) {
+						container.focus()
+						return
+					}
+
 					// In certain browsers, pressing escape while in full screen mode
 					// will exit full screen mode. We want to allow that, but not when
 					// escape is being handled by the editor. When a user has an editing
