@@ -33,7 +33,9 @@ export const PageItemInput = function PageItemInput({
 	return (
 		<Input
 			className="tlui-page-menu__item__input"
-			ref={(el) => (rInput.current = el)}
+			ref={(el) => {
+				rInput.current = el
+			}}
 			defaultValue={name}
 			onValueChange={handleChange}
 			onComplete={handleComplete}

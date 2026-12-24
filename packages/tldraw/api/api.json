@@ -489,13 +489,13 @@
                   "text": "): "
                 },
                 {
-                  "kind": "Reference",
-                  "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "kind": "Content",
+                  "text": "null | "
                 },
                 {
-                  "kind": "Content",
-                  "text": " | null"
+                  "kind": "Reference",
+                  "text": "React.JSX.Element",
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -895,13 +895,13 @@
                   "text": "): "
                 },
                 {
-                  "kind": "Reference",
-                  "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "kind": "Content",
+                  "text": "null | "
                 },
                 {
-                  "kind": "Content",
-                  "text": " | null"
+                  "kind": "Reference",
+                  "text": "React.JSX.Element",
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -1608,9 +1608,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -1620,7 +1624,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -1724,9 +1728,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -1736,7 +1744,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -2009,15 +2017,15 @@
             },
             {
               "kind": "Reference",
-              "text": "JSX.Element",
-              "canonicalReference": "@types/react!__global.JSX.Element:interface"
+              "text": "React.JSX.Element",
+              "canonicalReference": "@types/react!React.JSX.Element:interface"
             },
             {
               "kind": "Content",
               "text": ";"
             }
           ],
-          "fileUrlPath": "packages/tldraw/.tsbuild-api/lib/ui/hooks/useBreakpoint.d.ts",
+          "fileUrlPath": "packages/tldraw/src/lib/ui/hooks/useBreakpoint.tsx",
           "returnTypeTokenRange": {
             "startIndex": 3,
             "endIndex": 4
@@ -2229,12 +2237,12 @@
             },
             {
               "kind": "Content",
-              "text": "({ children }: {\n    children: any;\n}) => "
+              "text": "({ children }: {\n    children: any;\n}) => import(\"react\")."
             },
             {
               "kind": "Reference",
               "text": "JSX.Element",
-              "canonicalReference": "@types/react!__global.JSX.Element:interface"
+              "canonicalReference": "@types/react!React.JSX.Element:interface"
             }
           ],
           "fileUrlPath": "packages/tldraw/src/lib/ui/components/ContextMenu.tsx",
@@ -2511,9 +2519,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -2523,7 +2535,7 @@
               "fileUrlPath": "packages/tldraw/src/lib/ui/components/primitives/Dialog.tsx",
               "returnTypeTokenRange": {
                 "startIndex": 5,
-                "endIndex": 6
+                "endIndex": 7
               },
               "releaseTag": "Public",
               "overloadIndex": 1,
@@ -2549,9 +2561,13 @@
                   "text": "export declare function CloseButton(): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -2561,7 +2577,7 @@
               "fileUrlPath": "packages/tldraw/src/lib/ui/components/primitives/Dialog.tsx",
               "returnTypeTokenRange": {
                 "startIndex": 1,
-                "endIndex": 2
+                "endIndex": 3
               },
               "releaseTag": "Public",
               "overloadIndex": 1,
@@ -2586,9 +2602,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -2598,7 +2618,7 @@
               "fileUrlPath": "packages/tldraw/src/lib/ui/components/primitives/Dialog.tsx",
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "overloadIndex": 1,
@@ -2632,9 +2652,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -2644,7 +2668,7 @@
               "fileUrlPath": "packages/tldraw/.tsbuild-api/lib/ui/components/primitives/Dialog.d.ts",
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "overloadIndex": 1,
@@ -2678,9 +2702,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -2690,7 +2718,7 @@
               "fileUrlPath": "packages/tldraw/src/lib/ui/components/primitives/Dialog.tsx",
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "overloadIndex": 1,
@@ -2965,9 +2993,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -2977,7 +3009,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -3312,9 +3344,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -3324,7 +3360,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -3666,9 +3702,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -3678,7 +3718,7 @@
               "fileUrlPath": "packages/tldraw/src/lib/ui/components/primitives/DropdownMenu.tsx",
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "overloadIndex": 1,
@@ -3712,9 +3752,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -3724,7 +3768,7 @@
               "fileUrlPath": "packages/tldraw/src/lib/ui/components/primitives/DropdownMenu.tsx",
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "overloadIndex": 1,
@@ -3979,9 +4023,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -3991,7 +4039,7 @@
               "fileUrlPath": "packages/tldraw/src/lib/ui/components/primitives/DropdownMenu.tsx",
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "overloadIndex": 1,
@@ -4017,9 +4065,13 @@
                   "text": "export declare function Indicator(): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -4029,7 +4081,7 @@
               "fileUrlPath": "packages/tldraw/src/lib/ui/components/primitives/DropdownMenu.tsx",
               "returnTypeTokenRange": {
                 "startIndex": 1,
-                "endIndex": 2
+                "endIndex": 3
               },
               "releaseTag": "Public",
               "overloadIndex": 1,
@@ -4055,9 +4107,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -4067,7 +4123,7 @@
               "fileUrlPath": "packages/tldraw/src/lib/ui/components/primitives/DropdownMenu.tsx",
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "overloadIndex": 1,
@@ -4102,9 +4158,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -4114,7 +4174,7 @@
               "fileUrlPath": "packages/tldraw/src/lib/ui/components/primitives/DropdownMenu.tsx",
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "overloadIndex": 1,
@@ -4148,9 +4208,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -4160,7 +4224,7 @@
               "fileUrlPath": "packages/tldraw/src/lib/ui/components/primitives/DropdownMenu.tsx",
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "overloadIndex": 1,
@@ -4194,9 +4258,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -4206,7 +4274,7 @@
               "fileUrlPath": "packages/tldraw/src/lib/ui/components/primitives/DropdownMenu.tsx",
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "overloadIndex": 1,
@@ -4240,9 +4308,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -4252,7 +4324,7 @@
               "fileUrlPath": "packages/tldraw/src/lib/ui/components/primitives/DropdownMenu.tsx",
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "overloadIndex": 1,
@@ -4295,9 +4367,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -4307,7 +4383,7 @@
               "fileUrlPath": "packages/tldraw/src/lib/ui/components/primitives/DropdownMenu.tsx",
               "returnTypeTokenRange": {
                 "startIndex": 5,
-                "endIndex": 6
+                "endIndex": 7
               },
               "releaseTag": "Public",
               "overloadIndex": 1,
@@ -4341,9 +4417,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -4353,7 +4433,7 @@
               "fileUrlPath": "packages/tldraw/src/lib/ui/components/primitives/DropdownMenu.tsx",
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "overloadIndex": 1,
@@ -4585,9 +4665,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -4597,7 +4681,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -4715,9 +4799,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -4727,7 +4815,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -5575,9 +5663,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -5587,7 +5679,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -5711,9 +5803,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -5723,7 +5819,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -6367,9 +6463,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -6379,7 +6479,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -6539,9 +6639,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -6551,7 +6655,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -7814,9 +7918,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -7826,7 +7934,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -7864,9 +7972,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -7876,7 +7988,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -8126,9 +8238,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -8138,7 +8254,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -8585,9 +8701,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -8597,7 +8717,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -8671,9 +8791,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -8687,7 +8811,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 5
+                "endIndex": 6
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -9568,9 +9692,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -9584,7 +9712,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 5
+                "endIndex": 6
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -9945,9 +10073,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -9957,7 +10089,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -10837,9 +10969,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -10849,7 +10985,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -11082,9 +11218,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -11094,7 +11234,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -11549,9 +11689,13 @@
               "text": "export declare function OfflineIndicator(): "
             },
             {
+              "kind": "Content",
+              "text": "import(\"react\")."
+            },
+            {
               "kind": "Reference",
               "text": "JSX.Element",
-              "canonicalReference": "@types/react!__global.JSX.Element:interface"
+              "canonicalReference": "@types/react!React.JSX.Element:interface"
             },
             {
               "kind": "Content",
@@ -11561,7 +11705,7 @@
           "fileUrlPath": "packages/tldraw/.tsbuild-api/lib/ui/components/OfflineIndicator/OfflineIndicator.d.ts",
           "returnTypeTokenRange": {
             "startIndex": 1,
-            "endIndex": 2
+            "endIndex": 3
           },
           "releaseTag": "Public",
           "overloadIndex": 1,
@@ -12364,9 +12508,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -12376,7 +12524,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 4
+                "endIndex": 5
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -12549,9 +12697,13 @@
                   "text": "): "
                 },
                 {
+                  "kind": "Content",
+                  "text": "import(\"react\")."
+                },
+                {
                   "kind": "Reference",
                   "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -12565,7 +12717,7 @@
               "isStatic": false,
               "returnTypeTokenRange": {
                 "startIndex": 3,
-                "endIndex": 5
+                "endIndex": 6
               },
               "releaseTag": "Public",
               "isProtected": false,
@@ -13282,9 +13434,13 @@
               "text": "): "
             },
             {
+              "kind": "Content",
+              "text": "import(\"react\")."
+            },
+            {
               "kind": "Reference",
               "text": "JSX.Element",
-              "canonicalReference": "@types/react!__global.JSX.Element:interface"
+              "canonicalReference": "@types/react!React.JSX.Element:interface"
             },
             {
               "kind": "Content",
@@ -13294,7 +13450,7 @@
           "fileUrlPath": "packages/tldraw/src/lib/Tldraw.tsx",
           "returnTypeTokenRange": {
             "startIndex": 22,
-            "endIndex": 23
+            "endIndex": 24
           },
           "releaseTag": "Public",
           "overloadIndex": 1,
@@ -13754,9 +13910,13 @@
               "text": "): "
             },
             {
+              "kind": "Content",
+              "text": "import(\"react\")."
+            },
+            {
               "kind": "Reference",
               "text": "JSX.Element",
-              "canonicalReference": "@types/react!__global.JSX.Element:interface"
+              "canonicalReference": "@types/react!React.JSX.Element:interface"
             },
             {
               "kind": "Content",
@@ -13766,7 +13926,7 @@
           "fileUrlPath": "packages/tldraw/src/lib/ui/TldrawUiContextProvider.tsx",
           "returnTypeTokenRange": {
             "startIndex": 3,
-            "endIndex": 4
+            "endIndex": 5
           },
           "releaseTag": "Public",
           "overloadIndex": 1,
@@ -17751,8 +17911,8 @@
             },
             {
               "kind": "Reference",
-              "text": "JSX.Element",
-              "canonicalReference": "@types/react!__global.JSX.Element:interface"
+              "text": "React.JSX.Element",
+              "canonicalReference": "@types/react!React.JSX.Element:interface"
             },
             {
               "kind": "Content",
@@ -18816,8 +18976,8 @@
                 },
                 {
                   "kind": "Reference",
-                  "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "text": "React.JSX.Element",
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",
@@ -18902,8 +19062,8 @@
                 },
                 {
                   "kind": "Reference",
-                  "text": "JSX.Element",
-                  "canonicalReference": "@types/react!__global.JSX.Element:interface"
+                  "text": "React.JSX.Element",
+                  "canonicalReference": "@types/react!React.JSX.Element:interface"
                 },
                 {
                   "kind": "Content",

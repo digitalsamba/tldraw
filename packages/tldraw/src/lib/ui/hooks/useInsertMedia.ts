@@ -5,7 +5,7 @@ import { ExternalContentContext } from '../../ExternalContentContext'
 export function useInsertMedia() {
 	const editor = useEditor()
 	const externalContentProps = useContext(ExternalContentContext)
-	const inputRef = useRef<HTMLInputElement>()
+	const inputRef = useRef<HTMLInputElement | undefined>(undefined)
 
 	useEffect(() => {
 		const input = window.document.createElement('input')

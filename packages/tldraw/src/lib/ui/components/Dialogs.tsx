@@ -28,7 +28,13 @@ const Dialog = ({ id, component: ModalContent, onClose }: TLUiDialog) => {
 		<_Dialog.Root onOpenChange={handleOpenChange} defaultOpen>
 			<_Dialog.Portal container={container}>
 				<_Dialog.Overlay dir="ltr" className="tlui-dialog__overlay">
-					<_Dialog.Content dir="ltr" className="tlui-dialog__content">
+					<_Dialog.Content
+						dir="ltr"
+						className="tlui-dialog__content"
+						// Radix returns focus to a dialog's trigger, and ours have none. Focus left on the
+						// body would cut off the editor's keyboard shortcuts.
+						onCloseAutoFocus={() => container.focus()}
+					>
 						<ModalContent onClose={() => handleOpenChange(false)} />
 					</_Dialog.Content>
 				</_Dialog.Overlay>
