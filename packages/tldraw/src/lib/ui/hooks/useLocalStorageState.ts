@@ -25,7 +25,11 @@ export function useLocalStorageState<T = any>(key: string, defaultValue: T) {
 		(setter: T | ((value: T) => T)) => {
 			setState((s) => {
 				const value = typeof setter === 'function' ? (setter as any)(s) : setter
-				localStorage.setItem(key, JSON.stringify(value))
+				try {
+					localStorage.setItem(key, JSON.stringify(value))
+				} catch {
+					// The browser can refuse storage. The value then lasts until unmount.
+				}
 				return value
 			})
 		},

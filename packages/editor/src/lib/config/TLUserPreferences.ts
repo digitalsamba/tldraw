@@ -215,10 +215,18 @@ export function setUserPreferences(user: TLUserPreferences) {
 
 const isTest = typeof process !== 'undefined' && process.env.NODE_ENV === 'test'
 
-const channel =
-	typeof BroadcastChannel !== 'undefined' && !isTest
-		? new BroadcastChannel('tldraw-user-sync')
-		: null
+function openUserSyncChannel() {
+	if (typeof BroadcastChannel === 'undefined' || isTest) return null
+
+	try {
+		return new BroadcastChannel('tldraw-user-sync')
+	} catch {
+		// Firefox throws a SecurityError here when the user blocks cookies and site data
+		return null
+	}
+}
+
+const channel = openUserSyncChannel()
 
 channel?.addEventListener('message', (e) => {
 	const data = e.data as undefined | UserChangeBroadcastMessage
